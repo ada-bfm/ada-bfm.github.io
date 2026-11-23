@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ada-bfm.github.io/">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Ada-BFM adapts behavior foundation models for humanoid scene interaction through lightweight, depth-conditioned adapters.">
+  <title>Ada-BFM · Humanoid Scene Interaction</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/NimbusSans-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="assets/fonts/NimbusSans-Bold.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="#top" aria-label="Ada-BFM home"><img src="assets/favicon.svg" alt="" width="28" height="28">Ada-BFM</a>
+      <nav aria-label="Main navigation">
+        <a href="#overview">Abstract</a>
+        <a href="#demonstrations">Demonstrations</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cinematic-hero" id="top" aria-labelledby="paper-title">
+      <img class="mosaic-background" src="assets/images/research-mosaic.webp" alt="" width="1920" height="1080" fetchpriority="high">
+      <div class="cinematic-shade"></div>
+      <div class="cinematic-title">
+        <p class="project-name" translate="no">Ada-BFM</p>
+        <h1 id="paper-title">Adapting Behavior Foundation Models<br class="desktop-break"> for Humanoid Scene Interaction</h1>
+        <div class="resource-links">
+          <a class="button button-primary" href="assets/paper/ada-bfm.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg>Paper</a>
+          <button class="button button-outline" type="button" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg>Video</button>
+          <button class="button button-outline" type="button" disabled aria-label="Code (link coming soon)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>Code</button>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#paper-authors">Explore the research <span aria-hidden="true">↓</span></a>
+    </section>
+    <section class="paper-authors" id="paper-authors" aria-label="Authors and affiliations">
+      <div class="container">
+        <div class="authors" aria-label="Authors">
+          <span>Furui Xu<sup>1,2*</sup></span><span>Weishuai Zeng<sup>2,3*</sup></span><span>Zirui Wang<sup>2,4*</sup></span><span>Kangning Yin<sup>2,5</sup></span><span>Jiacheng Bao<sup>2</sup></span><span>Huayi Wang<sup>2</sup></span>
+          <div class="author-line-break" aria-hidden="true"></div>
+          <span>Yingying Qin<sup>6</sup></span><span>Yufei Xue<sup>2</sup></span><span>Yang Tang<sup>2</sup></span><span>Zenghao Tang<sup>2</sup></span><span>Kailin Li<sup>2†</sup></span><span>Jingbo Wang<sup>2†</sup></span><span>Weinan Zhang<sup>2†</sup></span>
+        </div>
+        <div class="affiliations">
+          <span><sup>1</sup>Fudan University</span><span><sup>2</sup>Shanghai Artificial Intelligence Laboratory</span><span><sup>3</sup>The Chinese University of Hong Kong</span>
+          <div class="affiliation-line-break" aria-hidden="true"></div>
+          <span><sup>4</sup>Zhejiang University</span><span><sup>5</sup>Shanghai Jiao Tong University</span><span><sup>6</sup>Southeast University</span>
+        </div>
+        <p class="author-notes"><sup>*</sup>Equal contribution <span><sup>†</sup>Corresponding authors</span></p>
+
+      </div>
+    </section>
+    <section class="hero container film-section" aria-label="Complete demonstration film">
+      <div class="hero-scenes" aria-label="Complete Ada-BFM demonstration film">
+        <video class="hero-loop hero-film" autoplay muted loop playsinline controls preload="none" poster="assets/images/stairs.webp" aria-label="Complete Ada-BFM demonstration film" data-src="assets/videos/ada-bfm-film.mp4">
+          <track kind="captions" data-src="assets/videos/ada-bfm-film.vtt" srclang="en" label="English action descriptions">
+        </video>
+      </div>
+      <div class="hero-caption"><p>One pretrained foundation. One shared adapted policy per interaction domain.</p><button id="motion-toggle" class="text-button" type="button" aria-pressed="false">Play demo</button></div>
+
+    </section>
+
+    <section class="overview-section" id="overview" aria-labelledby="overview-title">
+      <div class="container abstract-content">
+        <h2 id="overview-title">Abstract</h2>
+        <p>Behavior Foundation Models (BFMs) have emerged as a promising paradigm for general-purpose humanoid control through pretraining on large-scale behavioral data. However, their proficiency in whole-body coordination does not readily extend to scene interaction, which requires adapting motion to scene-dependent geometric constraints and contact dynamics. To bridge this gap, we introduce Ada-BFM, a post-training framework that adapts pretrained BFMs for humanoid scene interaction. Ada-BFM augments the original architecture with a lightweight adapter, enabling interaction-specific adjustments while leveraging pretrained control capabilities. Rather than producing a separate controller for each task, the framework yields a shared model for each interaction domain, supporting diverse tasks involving terrain or object interaction. Extensive experiments in simulation and the real world demonstrate that Ada-BFM enables diverse scene interaction behaviors, accelerates learning compared with training from scratch, and largely preserves pretrained behavioral competence. These findings establish Ada-BFM as an effective and efficient approach to extending the capabilities of BFMs beyond their pretraining settings while retaining their strengths in general whole-body control.</p>
+      </div>
+    </section>
+
+    <section class="container section-space" id="demonstrations" aria-label="Demonstrations">
+      <section class="demo-group" aria-labelledby="terrain-title">
+        <h2 id="terrain-title">Terrain interaction</h2>
+        <p class="shared-model-note">All demonstrations in this section use the same terrain-interaction model.</p>
+        <div id="terrain-grid" class="demo-grid"></div>
+      </section>
+      <section class="demo-group" aria-labelledby="object-title">
+        <h2 id="object-title">Object interaction</h2>
+        <p class="shared-model-note">All demonstrations in this section use the same object-interaction model.</p>
+        <div id="object-grid" class="demo-grid"></div>
+      </section>
+      <noscript><p>Enable JavaScript to browse the videos, or <a href="assets/videos/ada-bfm-film.mp4">watch the complete demonstration film</a>.</p></noscript>
+    </section>
+
+    <section class="container section-space retention-demo-section" id="motion-retention" aria-labelledby="motion-retention-title">
+      <h2 id="motion-retention-title">Retaining the pretrained BFM’s motion capabilities</h2>
+      <video class="retention-demo" data-src="assets/videos/retention.mp4" controls playsinline preload="none" poster="assets/images/retention.webp" aria-label="Demonstration of retained motion capabilities of the pretrained BFM" aria-describedby="retention-speed-note">
+        <track kind="captions" data-src="assets/videos/retention.vtt" srclang="en" label="English description">
+      </video>
+      <p id="retention-speed-note" class="evaluation-note retention-speed-note">Playback speed: 1.5× (default). Adjust the speed using the video controls.</p>
+    </section>
+
+    <section class="container section-space failure-section demo-group" id="failures" aria-labelledby="failures-title">
+      <h2 id="failures-title">Comparison with the pretrained BFM (without adaptation)</h2>
+      <div id="comparison-grid" class="demo-grid"></div>
+    </section>
+
+    <section class="method-section section-space" id="method" aria-labelledby="method-title">
+      <div class="container method-simple">
+        <h2 id="method-title">Method</h2>
+        <p class="method-description">Ada-BFM adapts a frozen behavior foundation model through lightweight, depth-conditioned adapters. A trainable depth encoder supplies scene information to gated cross-attention and feed-forward branches, enabling a shared adapted policy within each interaction domain while preserving pretrained whole-body control capabilities.</p>
+        <figure class="paper-figure architecture-figure">
+          <button type="button" class="figure-expand" data-figure="architecture" aria-label="Enlarge the Ada-BFM architecture diagram"><img src="assets/images/architecture.webp" alt="Ada-BFM architecture: a frozen Transformer backbone with trainable gated adapters conditioned on encoded depth frames." width="2400" height="1615" loading="lazy"></button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container section-space" id="results" aria-labelledby="results-title">
+      <div class="section-heading"><div><h2 id="results-title">Experimental Results</h2></div></div>
+      <div class="result-tabs" role="tablist" aria-label="Research results"><button id="tab-effectiveness" type="button" role="tab" aria-controls="panel-effectiveness" aria-selected="true" data-result="effectiveness">Effectiveness</button><button id="tab-efficiency" type="button" role="tab" aria-controls="panel-efficiency" aria-selected="false" tabindex="-1" data-result="efficiency">Efficiency</button><button id="tab-retention" type="button" role="tab" aria-controls="panel-retention" aria-selected="false" tabindex="-1" data-result="retention">Retention</button></div>
+
+      <div class="result-panel" id="panel-effectiveness" role="tabpanel" aria-labelledby="tab-effectiveness" tabindex="0"><div class="result-summary"><div><h3>Extending the capability boundary.</h3><p>Ada-BFM achieves the highest success rate among the compared methods in both interaction domains.</p></div><div class="result-numbers"><div><strong>99.14<span>%</span></strong><span>Terrain success rate</span></div><div><strong>65.75<span>%</span></strong><span>Object success rate</span></div></div></div><p class="evaluation-note">Simulation test sets, at a 0.5 m global body-position error threshold. Object interaction additionally requires the object-tracking success criterion.</p><figure class="paper-figure result-figure"><button type="button" class="figure-expand" data-figure="effectiveness" aria-label="Enlarge Success-rate curves for terrain and object interaction, including ViBe, PMT and HDMI baselines."><img src="assets/images/effectiveness.svg" alt="Success-rate curves for terrain and object interaction, including ViBe, PMT and HDMI baselines." width="2400" height="917" loading="lazy"><span class="expand-hint" aria-hidden="true">View larger ↗</span></button><figcaption>Figure 3. Success rate as the global body-position error threshold varies.</figcaption></figure><section class="research-detail" aria-labelledby="tracking-errors-title"><h3 id="tracking-errors-title">Tracking accuracy</h3><div class="table-scroll" role="region" aria-label="Table 1. Terrain body tracking errors" tabindex="0"><table><caption>Table 1. Terrain body tracking errors</caption><thead><tr><th scope="col">Method</th><th scope="col">Global position (m) ↓</th><th scope="col">Global rotation (rad) ↓</th><th scope="col">Local position (m) ↓</th><th scope="col">Local rotation (rad) ↓</th></tr></thead><tbody><tr><th scope="row">Pretrained BFM</th><td>0.822</td><td>0.940</td><td>0.465</td><td>0.810</td></tr><tr><th scope="row">SONIC</th><td>0.968</td><td>0.632</td><td>0.385</td><td>0.608</td></tr><tr><th scope="row">PMT</th><td>1.712</td><td>1.517</td><td>0.639</td><td>1.259</td></tr><tr><th scope="row">Full fine-tuning</th><td>0.103</td><td>0.203</td><td>0.057</td><td>0.201</td></tr><tr><th scope="row">Head-only</th><td>0.145</td><td>0.287</td><td>0.081</td><td>0.283</td></tr><tr><th scope="row">LoRA</th><td>0.060</td><td>0.134</td><td>0.036</td><td>0.137</td></tr><tr><th scope="row">ViBe</th><td>0.258</td><td>0.185</td><td>0.088</td><td>0.177</td></tr><tr><th scope="row">Task token</th><td>0.090</td><td>0.172</td><td>0.053</td><td>0.173</td></tr><tr class="ours"><th scope="row">Ada-BFM</th><td>0.042</td><td>0.081</td><td>0.023</td><td>0.084</td></tr></tbody></table></div><div class="table-scroll" role="region" aria-label="Table 2. Object interaction tracking errors" tabindex="0"><table><caption>Table 2. Object interaction tracking errors</caption><thead><tr><th scope="col">Method</th><th scope="col">Body global position (m) ↓</th><th scope="col">Body global rotation (rad) ↓</th><th scope="col">Body local position (m) ↓</th><th scope="col">Body local rotation (rad) ↓</th><th scope="col">Object global position (m) ↓</th><th scope="col">Object global rotation (rad) ↓</th></tr></thead><tbody><tr><th scope="row">Pretrained BFM</th><td>0.135</td><td>0.240</td><td>0.069</td><td>0.238</td><td>0.564</td><td>1.139</td></tr><tr><th scope="row">SONIC</th><td>0.318</td><td>0.255</td><td>0.054</td><td>0.230</td><td>0.590</td><td>1.075</td></tr><tr><th scope="row">HDMI</th><td>0.526</td><td>1.045</td><td>0.275</td><td>0.954</td><td>0.519</td><td>0.914</td></tr><tr><th scope="row">Full fine-tuning</th><td>0.428</td><td>0.864</td><td>0.217</td><td>0.838</td><td>0.544</td><td>1.115</td></tr><tr><th scope="row">Head-only</th><td>0.260</td><td>0.594</td><td>0.125</td><td>0.566</td><td>0.547</td><td>1.086</td></tr><tr><th scope="row">LoRA</th><td>0.403</td><td>0.855</td><td>0.220</td><td>0.823</td><td>0.571</td><td>1.155</td></tr><tr><th scope="row">ViBe</th><td>0.779</td><td>1.291</td><td>0.332</td><td>1.236</td><td>0.694</td><td>1.227</td></tr><tr><th scope="row">Task token</th><td>0.121</td><td>0.256</td><td>0.064</td><td>0.251</td><td>0.448</td><td>1.006</td></tr><tr class="ours"><th scope="row">Ada-BFM</th><td>0.114</td><td>0.297</td><td>0.069</td><td>0.290</td><td>0.243</td><td>0.745</td></tr></tbody></table></div><p class="evaluation-note">Global and yaw-aligned local tracking errors; lower is better. Body-only errors do not by themselves measure interaction success.</p></section><section class="research-detail" aria-labelledby="robustness-title"><h3 id="robustness-title">Robustness to scene offsets</h3><p>With the reference motion unchanged, Ada-BFM tolerates moderate terrain or object pose offsets. Success declines as the mismatch grows.</p><div class="table-scroll" role="region" aria-label="Table 3. Scene pose perturbations" tabindex="0"><table><caption>Table 3. Scene pose perturbations</caption><thead><tr><th scope="col">Level</th><th scope="col">x/y offset (m)</th><th scope="col">z offset (m)</th><th scope="col">Yaw offset (°)</th><th scope="col">Terrain SR (%)</th><th scope="col">Object SR (%)</th></tr></thead><tbody><tr><th scope="row">0</th><td>0</td><td>0</td><td>0</td><td>99.14</td><td>65.75</td></tr><tr><th scope="row">1</th><td>[-0.05, 0.05]</td><td>[-0.025, 0]</td><td>[-5, 5]</td><td>98.86</td><td>60.38</td></tr><tr><th scope="row">2</th><td>[-0.10, 0.10]</td><td>[-0.050, 0]</td><td>[-10, 10]</td><td>96.63</td><td>54.85</td></tr><tr><th scope="row">3</th><td>[-0.20, 0.20]</td><td>[-0.100, 0]</td><td>[-20, 20]</td><td>86.81</td><td>34.36</td></tr></tbody></table></div><p class="evaluation-note">Each motion is evaluated five times per level, with offsets sampled from the listed intervals. Level 0 applies no offsets.</p></section></div>
+      <div class="result-panel" id="panel-efficiency" role="tabpanel" aria-labelledby="tab-efficiency" tabindex="0" hidden><div class="result-summary"><div><h3>Build on coordination already learned.</h3><p>Ada-BFM learns faster and reaches higher rewards than training from scratch in both interaction domains. It also outperforms adaptation from a small pretrained BFM.</p></div></div><figure class="paper-figure result-figure"><button type="button" class="figure-expand" data-figure="efficiency" aria-label="Enlarge Training reward and body-position termination curves for Ada-BFM, a small pretrained BFM and training from scratch."><img src="assets/images/efficiency.webp" alt="Training reward and body-position termination curves for Ada-BFM, a small pretrained BFM and training from scratch." width="2400" height="982" loading="lazy"><span class="expand-hint" aria-hidden="true">View larger ↗</span></button><figcaption>Figure 4. Training reward and body-position termination rate. Both pretrained variants have fewer early body-position terminations than training from scratch.</figcaption></figure><section class="research-detail" aria-labelledby="pretraining-title"><h3 id="pretraining-title">The pretrained foundation matters</h3><p>A higher-capacity BFM pretrained on a more diverse motion dataset provides a stronger starting point for scene interaction.</p><div class="table-scroll" role="region" aria-label="Table 4. Test-set success after training" tabindex="0"><table><caption>Table 4. Test-set success after training</caption><thead><tr><th scope="col">Method</th><th scope="col">Terrain SR (%)</th><th scope="col">Object SR (%)</th></tr></thead><tbody><tr class="ours"><th scope="row">Ada-BFM</th><td>99.14</td><td>65.75</td></tr><tr><th scope="row">Ada-BFM (small pretrained)</th><td>78.19</td><td>41.64</td></tr><tr><th scope="row">Training from scratch</th><td>0.41</td><td>11.51</td></tr></tbody></table></div><p class="evaluation-note">Success rates use the same domain-specific evaluation criteria as the effectiveness comparison.</p></section></div>
+      <div class="result-panel" id="panel-retention" role="tabpanel" aria-labelledby="tab-retention" tabindex="0" hidden><div class="result-summary"><div><h3>Adapt without starting over.</h3><p>Ada-BFM retains 94.4% BONES success after terrain adaptation and 89.3% after object adaptation, compared with 97.2% for the frozen pretrained BFM.</p></div><p class="retention-note">Ada-BFM retains more than Task token after terrain adaptation; Task token retains more after object adaptation. Consider retention alongside scene-interaction success.</p></div><div class="table-scroll" role="region" aria-label="Table 5. BONES Test Set success rate" tabindex="0"><table><caption>Table 5. BONES Test Set success rate</caption><thead><tr><th scope="col">Method</th><th scope="col">After terrain adaptation (%)</th><th scope="col">After object adaptation (%)</th></tr></thead><tbody><tr><th scope="row">Pretrained BFM (frozen reference)</th><td>97.2</td><td>97.2</td></tr><tr><th scope="row">Full fine-tuning</th><td>73.4</td><td>40.8</td></tr><tr><th scope="row">Head-only</th><td>87.5</td><td>46.5</td></tr><tr><th scope="row">LoRA</th><td>84.9</td><td>35.1</td></tr><tr><th scope="row">ViBe</th><td>53.9</td><td>27.1</td></tr><tr><th scope="row">Task token</th><td>93.6</td><td>92.9</td></tr><tr class="ours"><th scope="row">Ada-BFM</th><td>94.4</td><td>89.3</td></tr></tbody></table></div><p class="evaluation-note">Same 10,000-clip BONES manifest, at a 0.5 m global body-position threshold. Adapted checkpoints are evaluated with their scene pathway enabled.</p><section class="research-detail" aria-labelledby="categories-title"><h3 id="categories-title">Which motion capabilities change?</h3><p>Retention varies by motion category. Stunts and unusual locomotion show larger drops, while many everyday motion categories remain closer to the frozen reference.</p><figure class="paper-figure result-figure"><button type="button" class="figure-expand" data-figure="bones-categories" aria-label="Enlarge BONES success-rate drops by motion category for terrain and object adaptation, with clip counts."><img src="assets/images/bones-categories.svg" alt="BONES success-rate drops by motion category for terrain and object adaptation, with clip counts." width="2400" height="1244" loading="lazy"><span class="expand-hint" aria-hidden="true">View larger ↗</span></button><figcaption>Figure 5. Success-rate decrease relative to the frozen pretrained BFM, in percentage points; lower is better. n denotes the number of clips in each category.</figcaption></figure></section></div>
+    </section>
+
+  </main>
+
+  <footer class="container"><div class="footer-top"><a class="wordmark" href="#top">Ada-BFM</a><p>Adapting Behavior Foundation Models for Humanoid Scene Interaction</p><a class="quiet-link" href="#top">Back to top ↑</a></div></footer>
+
+  <dialog id="media-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><div><p id="dialog-domain"></p><h2 id="dialog-title"></h2></div><button type="button" id="close-dialog" class="close-button" aria-label="Close media viewer">×</button></div><div id="dialog-content"></div><p id="dialog-description"></p><p class="dialog-keyboard">Press Esc to close</p></dialog>
+  <div class="sr-only" id="media-status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.133
+single terrain interaction adapted policy
+Step over obstacle
+
+2
+00:00:07.133 --> 00:00:12.333
+single terrain interaction adapted policy
+Step up and jump down
+
+3
+00:00:12.333 --> 00:00:16.133
+single terrain interaction adapted policy
+Step over curbs
+
+4
+00:00:16.133 --> 00:00:21.467
+single terrain interaction adapted policy
+Step over curbs
+3× speed
+
+5
+00:00:21.467 --> 00:00:23.267
+single terrain interaction adapted policy
+Step over curbs
+Misstep
+
+6
+00:00:23.267 --> 00:00:24.467
+single terrain interaction adapted policy
+Step over curbs
+Recovery!
+
+7
+00:00:24.467 --> 00:00:30.467
+single terrain interaction adapted policy
+Step over curbs
+3× speed
+
+8
+00:00:30.467 --> 00:00:31.200
+single terrain interaction adapted policy
+Step over curbs
+
+9
+00:00:31.200 --> 00:00:39.500
+single terrain interaction adapted policy
+Ascend a slope
+
+10
+00:00:39.500 --> 00:00:50.300
+single terrain interaction adapted policy
+Ascend stairs
+
+11
+00:00:50.300 --> 00:00:59.100
+single terrain interaction adapted policy
+Descend stairs
+
+12
+00:00:59.100 --> 00:01:01.667
+single object interaction adapted policy
+Lift a heavy box
+Over 3 kg of water inside
+3× speed
+
+13
+00:01:01.667 --> 00:01:08.733
+single object interaction adapted policy
+Lift a heavy box
+Over 3 kg of water inside
+
+14
+00:01:08.733 --> 00:01:16.433
+single object interaction adapted policy
+Locomotion while holding a box
+
+15
+00:01:16.433 --> 00:01:25.033
+single object interaction adapted policy
+1080° rapid turn while holding a box
+
+16
+00:01:25.033 --> 00:01:29.533
+single object interaction adapted policy
+1080° rapid turn while holding a box
+2× speed
+
+17
+00:01:29.533 --> 00:01:31.600
+single object interaction adapted policy
+1080° rapid turn while holding a box
+
+18
+00:01:31.600 --> 00:01:37.533
+single object interaction adapted policy
+Lift a box repeatedly
+
+19
+00:01:37.533 --> 00:01:41.267
+single object interaction adapted policy
+Lift a box repeatedly
+2× speed
+
+20
+00:01:41.267 --> 00:01:47.933
+single object interaction adapted policy
+Lift diverse objects
+
+21
+00:01:47.933 --> 00:01:53.000
+single object interaction adapted policy
+Push a box
+
+22
+00:01:53.000 --> 00:01:57.500
+single object interaction adapted policy
+Kick a box
