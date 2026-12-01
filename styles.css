@@ -349,3 +349,13 @@ h2{font-size:clamp(30px,3vw,42px);letter-spacing:-1.2px}
 .secondary-results .table-scroll{margin-top:20px}
 
 .retention-speed-note{text-align:center}
+
+/* Citation: inset monospace block and copy control. */
+.bibtex-section{border-top:1px solid var(--line)}
+.bibtex-section h2{text-align:left;font-size:32px}
+.bibtex-container{position:relative;margin-top:26px;min-width:0}
+.bibtex-block{margin:0;padding:60px 26px 26px;border:1px solid var(--line);border-radius:12px;background:var(--wash);color:var(--ink);font:14px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-x:auto;white-space:pre;tab-size:2}
+.bibtex-copy{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--muted);font-size:12px}
+.bibtex-copy:hover{color:var(--blue);background:#edf3fd}
+.bibtex-copy svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.bibtex-block{font-size:12px;padding:56px 16px 20px}}

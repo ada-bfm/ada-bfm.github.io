@@ -330,3 +330,21 @@ new IntersectionObserver(entries => {
 }).observe(retentionVideo);
 document.addEventListener('visibilitychange', () => { if (document.hidden) retentionVideo.pause(); });
 new MutationObserver(() => { if (dialog.open) retentionVideo.pause(); }).observe(dialog, {attributes: true, attributeFilter: ['open']});
+
+// Copy the exact citation, with a local-file fallback.
+const bibtexCopy = document.querySelector('.bibtex-copy');
+bibtexCopy.addEventListener('click', async () => {
+  const text = document.querySelector('.bibtex-block code').textContent;
+  const status = document.querySelector('#bibtex-status');
+  let copied = false;
+  try { await navigator.clipboard.writeText(text); copied = true; } catch {
+    const input = document.createElement('textarea');
+    input.value = text; input.style.position = 'fixed'; input.style.opacity = '0';
+    document.body.append(input); input.select();
+    try { copied = document.execCommand('copy'); } finally { input.remove(); bibtexCopy.focus({preventScroll:true}); }
+  }
+  bibtexCopy.querySelector('span').textContent = copied ? 'Copied!' : 'Copy';
+  status.textContent = copied ? 'BibTeX citation copied.' : 'Copy unavailable. Select the citation text to copy it.';
+  clearTimeout(bibtexCopy._reset);
+  bibtexCopy._reset = setTimeout(() => { bibtexCopy.querySelector('span').textContent = 'Copy'; }, 2000);
+});

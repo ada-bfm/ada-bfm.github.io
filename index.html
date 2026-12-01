@@ -122,6 +122,20 @@
       <div class="result-panel" id="panel-retention" role="tabpanel" aria-labelledby="tab-retention" tabindex="0" hidden><div class="result-summary"><div><h3>Adapt without starting over.</h3><p>Ada-BFM retains 94.4% BONES success after terrain adaptation and 89.3% after object adaptation, compared with 97.2% for the frozen pretrained BFM.</p></div><p class="retention-note">Ada-BFM retains more than Task token after terrain adaptation; Task token retains more after object adaptation. Consider retention alongside scene-interaction success.</p></div><div class="table-scroll" role="region" aria-label="Table 5. BONES Test Set success rate" tabindex="0"><table><caption>Table 5. BONES Test Set success rate</caption><thead><tr><th scope="col">Method</th><th scope="col">After terrain adaptation (%)</th><th scope="col">After object adaptation (%)</th></tr></thead><tbody><tr><th scope="row">Pretrained BFM (frozen reference)</th><td>97.2</td><td>97.2</td></tr><tr><th scope="row">Full fine-tuning</th><td>73.4</td><td>40.8</td></tr><tr><th scope="row">Head-only</th><td>87.5</td><td>46.5</td></tr><tr><th scope="row">LoRA</th><td>84.9</td><td>35.1</td></tr><tr><th scope="row">ViBe</th><td>53.9</td><td>27.1</td></tr><tr><th scope="row">Task token</th><td>93.6</td><td>92.9</td></tr><tr class="ours"><th scope="row">Ada-BFM</th><td>94.4</td><td>89.3</td></tr></tbody></table></div><p class="evaluation-note">Same 10,000-clip BONES manifest, at a 0.5 m global body-position threshold. Adapted checkpoints are evaluated with their scene pathway enabled.</p><section class="research-detail" aria-labelledby="categories-title"><h3 id="categories-title">Which motion capabilities change?</h3><p>Retention varies by motion category. Stunts and unusual locomotion show larger drops, while many everyday motion categories remain closer to the frozen reference.</p><figure class="paper-figure result-figure"><button type="button" class="figure-expand" data-figure="bones-categories" aria-label="Enlarge BONES success-rate drops by motion category for terrain and object adaptation, with clip counts."><img src="assets/images/bones-categories.svg" alt="BONES success-rate drops by motion category for terrain and object adaptation, with clip counts." width="2400" height="1244" loading="lazy"><span class="expand-hint" aria-hidden="true">View larger ↗</span></button><figcaption>Figure 5. Success-rate decrease relative to the frozen pretrained BFM, in percentage points; lower is better. n denotes the number of clips in each category.</figcaption></figure></section></div>
     </section>
 
+    <section class="container section-space bibtex-section" id="bibtex" aria-labelledby="bibtex-title">
+      <h2 id="bibtex-title">BibTeX</h2>
+      <div class="bibtex-container">
+        <button class="bibtex-copy" type="button" aria-label="Copy BibTeX citation" title="Copy BibTeX"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button>
+        <pre class="bibtex-block" tabindex="0" aria-label="BibTeX citation"><code>@article{xu2026ada,
+  title={Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction},
+  author={Xu, Furui and Zeng, Weishuai and Wang, Zirui and Yin, Kangning and Bao, Jiacheng and Wang, Huayi and Qin, Yingying and Xue, Yufei and Tang, Yang and Tang, Zenghao and others},
+  journal={arXiv preprint arXiv:2611.31863},
+  year={2026}
+}</code></pre>
+      </div>
+      <p class="sr-only" id="bibtex-status" role="status"></p>
+    </section>
+
   </main>
 
   <footer class="container"><div class="footer-top"><a class="wordmark" href="#top">Ada-BFM</a><p>Adapting Behavior Foundation Models for Humanoid Scene Interaction</p><a class="quiet-link" href="#top">Back to top ↑</a></div></footer>
